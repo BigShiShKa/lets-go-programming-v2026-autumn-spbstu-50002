@@ -1,0 +1,10 @@
+all: false
+packages:
+  task-6/internal/wifi:
+    config:
+      dir: internal/wifi
+      filename: WiFiHandle_test.go
+      pkgname: wifi_test
+      structname: WiFiHandle
+    interfaces:
+      WiFiHandle:
