@@ -1,0 +1,6 @@
+/README.md
+/go.sum
+/bin/
+/coverage.out
+*.exe
+*.test
