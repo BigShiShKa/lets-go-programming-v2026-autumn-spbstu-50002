@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValCurs>
+  <Valute><NumCode>840</NumCode><CharCode>USD</CharCode><Value>90,5000</Value></Valute>
+  <Valute><NumCode>978</NumCode><CharCode>EUR</CharCode><Value>98,2500</Value></Valute>
+</ValCurs>

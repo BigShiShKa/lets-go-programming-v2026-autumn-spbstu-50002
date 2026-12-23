@@ -1,0 +1,2 @@
+input-file: "source/example.xml"
+output-file: "result/rates.json"
