@@ -1,5 +1,6 @@
-/README.md
-/go.sum
+README.md
+readme.md
+go.sum
 /coverage*.out
 /coverage*.html
 *.test
